@@ -1,0 +1,47 @@
+# 外设盲抽袋 · Blind Bag of PC Peripherals
+
+单文件页面，双击 `peripheral-hub.html` 即可使用：不依赖服务器，不需要安装任何东西。
+
+## 功能
+
+- **网页驱动入口**：只收录提供网页端驱动的品牌，一键直达各家配置页；同一品牌另有客户端的也一并给出下载入口
+- **识别本机设备**：通过 WebHID 读取已连接的键盘、鼠标、耳机，自动定位到对应品牌入口；按 VID/PID 匹配到具体型号，识别不到型号时回退到品牌
+- **我的设备**：设备记录在浏览器本地，可改品类、可删除；支持手填品牌、手动添加无法识别的设备，并可导出 / 导入 JSON
+- **抽取**：从已记录的设备里按键盘、鼠标、耳机各抽一件
+
+浏览器需支持 WebHID（Chrome / Edge）。建议用 `http://127.0.0.1` 而非 `file://` 打开，这样设备授权会被浏览器记住，不必每次重新选择。
+
+## 已支持的品牌
+
+| 品牌 | 网页驱动 | 品类 |
+| --- | --- | --- |
+| ATK（VXE） | https://hub.atk.pro | 键盘、鼠标、耳机 |
+| VGN | https://hub.vgnclub.com | 键盘、鼠标、耳机 |
+| 狼蛛 AULA | https://hub.aulacn.com | 键盘、鼠标 |
+| 达尔优 DAREU | https://dr.dareu.com/ | 键盘、鼠标、耳机 |
+| 雷柏 RAPOO | https://hub.rapoo.cn | 键盘、鼠标 |
+| 前行者 EWEADN | https://www.eweadn.cn/driver | 键盘、鼠标、耳机 |
+| 黑爵 AJAZZ | https://www.a-jazz.com/h-col-157.html | 键盘、鼠标 |
+| 红龙 Redragon | https://www.redragonzone.cn/content/index/56 | 键盘、鼠标 |
+| 高斯 GANSS | https://ganss.driveall.cn/ | 键盘 |
+| 魔极客 MonsGeek | https://web.monsgeek.cn/ | 键盘 |
+| 美加狮 MAD CATZ | https://hub.fgg.com.cn | 键盘 |
+| LEOBOG 莱奥伯格 | https://www.leobog.com/web-driven | 键盘、鼠标 |
+| AKKO 艾酷 | https://hub.akkogear.com | 键盘、鼠标、耳机 |
+| 迈从 MCHOSE | http://www.mchose.com.cn:9999/ | 键盘、鼠标 |
+| NuPhy | https://nuphyio.com | 键盘 |
+| Keychron（Lemokey） | https://launcher.keychron.com | 键盘、鼠标 |
+| Wooting | https://wootility.io | 键盘 |
+| MelGeek | https://hive.melgeek.cn | 键盘 |
+| IQUNIX | https://ez.iqunix.com | 键盘 |
+| Arbiter Studio | https://app.arbiterstudio.com | 键盘 |
+| Keyverse | https://www.infiverse.cn | 键盘 |
+
+通用配置器（非品牌，供 QMK 键盘使用）：
+
+| 工具 | 网页驱动 |
+| --- | --- |
+| VIA | https://usevia.app |
+| Vial | https://vial.rocks |
+
+共 21 个品牌，全部提供网页端驱动。
