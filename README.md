@@ -16,7 +16,7 @@
 | 品牌 | 网页驱动 | 品类 |
 | --- | --- | --- |
 | ATK（VXE） | https://hub.atk.pro | 键盘、鼠标、耳机 |
-| VGN | https://hub.vgnclub.com | 键盘、鼠标、耳机 |
+| VGN | https://hub.vgnlab.com.cn/ | 键盘、鼠标、耳机 |
 | 狼蛛 AULA | https://hub.aulacn.com | 键盘、鼠标 |
 | 达尔优 DAREU | https://dr.dareu.com/ | 键盘、鼠标、耳机 |
 | 雷柏 RAPOO | https://hub.rapoo.cn | 键盘、鼠标 |
@@ -24,18 +24,18 @@
 | 黑爵 AJAZZ | https://www.a-jazz.com/h-col-157.html | 键盘、鼠标 |
 | 红龙 Redragon | https://www.redragonzone.cn/content/index/56 | 键盘、鼠标 |
 | 高斯 GANSS | https://ganss.driveall.cn/ | 键盘 |
-| 魔极客 MonsGeek | https://web.monsgeek.cn/ | 键盘 |
+| 魔极客 MonsGeek | https://web.monsgeek.com/ | 键盘 |
 | 美加狮 MAD CATZ | https://hub.fgg.com.cn | 键盘 |
 | LEOBOG 莱奥伯格 | https://www.leobog.com/web-driven | 键盘、鼠标 |
 | AKKO 艾酷 | https://hub.akkogear.com | 键盘、鼠标、耳机 |
-| 迈从 MCHOSE | http://www.mchose.com.cn:9999/ | 键盘、鼠标 |
+| 迈从 MCHOSE | https://www.mchose.com.cn/#/connectDevice | 键盘、鼠标 |
 | NuPhy | https://nuphyio.com | 键盘 |
 | Keychron（Lemokey） | https://launcher.keychron.com | 键盘、鼠标 |
 | Wooting | https://wootility.io | 键盘 |
 | MelGeek | https://hive.melgeek.cn | 键盘 |
 | IQUNIX | https://ez.iqunix.com | 键盘 |
 | Arbiter Studio | https://app.arbiterstudio.com | 键盘 |
-| Keyverse | https://www.infiverse.cn | 键盘 |
+| Keyverse 无穹 | https://hub.infiverse.cn/ | 键盘 |
 
 通用配置器（非品牌，供 QMK 键盘使用）：
 
