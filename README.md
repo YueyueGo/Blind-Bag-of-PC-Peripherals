@@ -2,9 +2,7 @@
 
 在线访问 / Live: https://yueyuego.github.io/Blind-Bag-of-PC-Peripherals/
 
-[中文](#zh) · [English](#en)
-
-<a id="zh"></a>
+[中文](#中文) · [English](#english)
 
 ## 中文
 
@@ -53,8 +51,6 @@
 | Vial | https://vial.rocks |
 
 共 21 个品牌，全部提供网页端驱动。
-
-<a id="en"></a>
 
 ## English
 
