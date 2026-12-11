@@ -14,6 +14,7 @@
 - **识别本机设备**：通过 WebHID 读取已连接的键盘、鼠标、耳机，自动定位到对应品牌入口；按 VID/PID 匹配到具体型号，识别不到型号时回退到品牌
 - **我的设备**：设备记录在浏览器本地，可改品类、可删除；支持手填品牌、手动添加无法识别的设备，并可导出 / 导入 JSON
 - **抽取**：从已记录的设备里按键盘、鼠标、耳机各抽一件
+- **中英文切换**：页头右上角的 `EN` / `中文` 可随时切换界面语言，选择会被记住
 
 浏览器需支持 WebHID（Chrome / Edge）。线上访问用 HTTPS 即可；本地打开时建议用 `http://127.0.0.1` 而非 `file://`，这样设备授权会被浏览器记住，不必每次重新选择。
 
@@ -62,6 +63,7 @@ The whole site is a single `index.html`. Open it in any browser — no server, n
 - **Detect my devices**: reads connected keyboards, mice and headsets over WebHID and points to the matching brand; matched to a specific model by VID/PID, falling back to the brand when the model is unknown
 - **My devices**: records live in browser local storage — change the category, delete an entry, type a brand by hand to add a device that cannot be detected, and export / import as JSON
 - **Draw**: picks one keyboard, one mouse and one headset from your recorded devices
+- **Language switch**: toggle between Chinese and English from the header; the choice is remembered
 
 Requires WebHID (Chrome / Edge). The hosted site runs over HTTPS; when opening the file locally, prefer `http://127.0.0.1` over `file://` so device permissions are remembered instead of being requested again each time.
 

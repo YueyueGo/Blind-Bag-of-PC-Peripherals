@@ -35,6 +35,10 @@ h1{font-size:17px;font-weight:600;margin:0;letter-spacing:.2px}
 .btn.blue{background:var(--blue);color:#fff}
 .btn.blue:hover{background:#416cb3}
 .btn.sm{padding:6px 11px;font-size:12.5px;border-radius:7px}
+.langbtn{background:none;border:0;color:var(--ink3);font:12px/1 inherit;letter-spacing:.4px;
+  cursor:pointer;padding:8px 7px;margin-right:2px;flex:none}
+.langbtn:hover{color:var(--ink)}
+html[lang=en] body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 input[type=text],select{background:var(--field);border:0;color:var(--ink);border-radius:9px;padding:9px 12px;font:13px/1.4 inherit;outline:none}
 input[type=text]::placeholder{color:var(--ink3)}
 input[type=text]:focus,select:focus{background:#26334a}
@@ -111,10 +115,11 @@ h1{display:flex;align-items:center;gap:9px}
 
 <header>
   <div>
-    <h1><img class="appicon" src="data:image/png;base64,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" alt="">外设盲抽袋</h1>
+    <h1><img class="appicon" src="data:image/png;base64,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" alt=""><span id="appName">外设盲抽袋</span></h1>
     <div class="meta" id="meta">Blind Bag of PC Peripherals</div>
   </div>
   <div class="dev-act">
+    <button class="langbtn" id="lang" title="">EN</button>
     <button class="btn ghost" id="scan">识别本机设备</button>
     <button class="btn ghost" id="addnew">手动添加</button>
     <button class="btn" id="draw">抽取</button>
@@ -136,7 +141,7 @@ h1{display:flex;align-items:center;gap:9px}
 <div class="grid" id="grid"></div>
 
 <footer>
-  <div>本站非官方站点，仅提供官方入口跳转，不托管任何驱动或固件文件。</div>
+  <div id="footNote">本站非官方站点，仅提供官方入口跳转，不托管任何驱动或固件文件。</div>
   <div style="margin-top:8px">
     <button id="exp">导出设备</button>
     <button id="imp">导入</button>
@@ -266,6 +271,111 @@ function persist(o){
 const $ = s => document.querySelector(s);
 const byId = id => BRANDS.find(b => b.id === id);
 
+/* ---------- 文案 ---------- */
+/* 界面上所有可见文案都集中在这里；品牌名、型号名是专有名词，不翻译 */
+const T = {
+  zh: {
+    appName: "外设盲抽袋", meta: "Blind Bag of PC Peripherals",
+    scan: "识别本机设备", addManual: "手动添加", draw: "抽取", search: "搜索品牌（按 / 搜索）",
+    catAll: "全部", catKb: "键盘", catMouse: "鼠标", catHeadset: "耳机",
+    kindKb: "键盘", kindMouse: "鼠标", kindHeadset: "耳机",
+    foot: "本站非官方站点，仅提供官方入口跳转，不托管任何驱动或固件文件。",
+    exportDev: "导出设备", importDev: "导入", close: "关闭",
+    formBoth: "网页 + 客户端", formWeb: "网页驱动", formDesk: "仅客户端",
+    openWeb: "打开网页驱动", client: "客户端",
+    goBrand: "前往 {b}", dlClient: "下载客户端", viaConfig: "在 VIA 中配置",
+    recordedDev: "已记录的设备", recorded: "已记录", unknownModel: " 设备（型号未收录）",
+    addBtn: "添加", removeBtn: "移除", save: "保存", cancel: "取消", del: "删除",
+    manualTag: "手动添加",
+    pickBrand: "选择品牌", ownBrand: "自行输入品牌", brandName: "品牌名称", model: "型号",
+    unnamed: "未命名设备", notListed: "未收录", noBrand: "品牌未指定",
+    resultTitle: "识别结果 · {n} 台设备",
+    mineTitle: "我的设备", mineCnt: "{n} 台 · 已记录在本机",
+    drawTitle: "抽取", drawResult: "抽取结果", rolling: "抽取中",
+    redraw: "再抽一次", drawStat: "本页已抽取 {n} 次",
+    drawEmpty: "尚无已记录的设备。请先通过「识别本机设备」或「手动添加」录入设备后再抽取。",
+    addTitle: "手动添加设备", stored: "已记录 {n} 台", noMatch: "没有匹配的条目。",
+    errTitle: "无法识别", noHid: "当前浏览器不支持 WebHID，请改用 Chrome 或 Edge。",
+    noAuth: "未获得设备授权：{e}", noPickTitle: "未选择设备",
+    noPick: "未选择任何设备。请改用有线或 2.4G 连接后重试，蓝牙连接无法被识别。",
+    badFile: "请选择由本页导出的 JSON 文件。",
+    lsBlocked: "浏览器已禁止本地存储，设备指认仅在当前标签页内有效。长期保存请使用页脚的「导出设备」功能。",
+    langBtn: "EN", langTip: "Switch to English"
+  },
+  en: {
+    appName: "Blind Bag of PC Peripherals", meta: "外设盲抽袋",
+    scan: "Detect devices", addManual: "Add manually", draw: "Draw", search: "Search brands (press /)",
+    catAll: "All", catKb: "Keyboards", catMouse: "Mice", catHeadset: "Headsets",
+    kindKb: "Keyboard", kindMouse: "Mouse", kindHeadset: "Headset",
+    foot: "Unofficial site. Links point to official pages only; no drivers or firmware are hosted here.",
+    exportDev: "Export", importDev: "Import", close: "Close",
+    formBoth: "Web + desktop", formWeb: "Web driver", formDesk: "Desktop only",
+    openWeb: "Open web driver", client: "Desktop app",
+    goBrand: "Open {b}", dlClient: "Download client", viaConfig: "Configure in VIA",
+    recordedDev: "Recorded device", recorded: "Recorded", unknownModel: " device (model not listed)",
+    addBtn: "Add", removeBtn: "Remove", save: "Save", cancel: "Cancel", del: "Delete",
+    manualTag: "Added manually",
+    pickBrand: "Select brand", ownBrand: "Enter brand", brandName: "Brand name", model: "Model",
+    unnamed: "Unnamed device", notListed: "not listed", noBrand: "Brand not set",
+    resultTitle: "Detected · {n} device(s)",
+    mineTitle: "My devices", mineCnt: "{n} · stored on this device",
+    drawTitle: "Draw", drawResult: "Draw result", rolling: "Drawing…",
+    redraw: "Draw again", drawStat: "Drawn {n} time(s) on this page",
+    drawEmpty: "No devices recorded yet. Add one first with “Detect devices” or “Add manually”.",
+    addTitle: "Add a device manually", stored: "{n} recorded", noMatch: "Nothing matches that.",
+    errTitle: "Cannot detect", noHid: "This browser does not support WebHID. Use Chrome or Edge.",
+    noAuth: "Device permission was not granted: {e}", noPickTitle: "No device selected",
+    noPick: "No device was selected. Try again over USB or a 2.4 GHz dongle — Bluetooth connections cannot be detected.",
+    badFile: "Please choose a JSON file exported from this page.",
+    lsBlocked: "Local storage is blocked, so device records only last for this tab. Use “Export” in the footer to keep them.",
+    langBtn: "中文", langTip: "切换为中文"
+  }
+};
+const CAT_KEY = { all: "catAll", kb: "catKb", mouse: "catMouse", headset: "catHeadset" };
+const KIND_KEY = { kb: "kindKb", mouse: "kindMouse", headset: "kindHeadset" };
+
+const LANG_KEY = "bbpp.lang";
+function savedLang(){
+  try { const v = localStorage.getItem(LANG_KEY); if (v === "zh" || v === "en") return v; } catch (e) {}
+  return String(navigator.language || "zh").toLowerCase().indexOf("zh") === 0 ? "zh" : "en";
+}
+let LANG = savedLang();
+const t = k => (T[LANG] && T[LANG][k]) || T.zh[k] || k;
+const tf = (k, v) => t(k).replace(/\{(\w+)\}/g, (m, g) => (v && v[g] != null ? v[g] : m));
+const kindLabel = k => t(KIND_KEY[k] || "kindKb");
+
+function setLang(l){
+  LANG = l === "en" ? "en" : "zh";
+  try { localStorage.setItem(LANG_KEY, LANG); } catch (e) {}
+  applyLang();
+}
+
+/* 静态文案 + 依赖文案的区块都重画一遍；已打开的面板 / 弹窗按当前状态就地重绘 */
+function applyLang(){
+  document.documentElement.lang = LANG === "zh" ? "zh-CN" : "en";
+  $("#appName").textContent = t("appName");
+  $("#meta").textContent = t("meta");
+  $("#scan").textContent = t("scan");
+  $("#addnew").textContent = t("addManual");
+  $("#draw").textContent = t("draw");
+  $("#q").placeholder = t("search");
+  document.querySelectorAll("#chips .chip").forEach(c => {
+    const k = CAT_KEY[c.dataset.cat];
+    if (k) c.textContent = t(k);
+  });
+  $("#footNote").textContent = t("foot");
+  $("#exp").textContent = t("exportDev");
+  $("#imp").textContent = t("importDev");
+  $("#mClose").textContent = t("close");
+  $("#lang").textContent = t("langBtn");
+  $("#lang").title = t("langTip");
+  render(); renderMine();
+  if (bagMode === "empty") paintEmpty();
+  else if (lastDraw) paintBag(lastDraw);
+  if (modalPainter && !modalEl.classList.contains("hide")) { modalPainter(); }
+  if (bannerOn) $("#banner").textContent = t("lsBlocked");
+}
+
 /* 已记录条目 → 可渲染的品牌信息。目录内品牌取定义，自行输入的只保留名称 */
 function brandInfo(entry){
   const b = byId(entry && entry.brand);
@@ -295,13 +405,13 @@ function readBind(box){
 let cat = "all", kw = "", hits = new Set();
 
 function formOf(b){ return b.web && b.desk ? "both" : (b.web ? "web" : "desk"); }
-function formLabel(f){ return f === "both" ? "网页 + 客户端" : (f === "web" ? "网页驱动" : "仅客户端"); }
+function formLabel(f){ return t(f === "both" ? "formBoth" : (f === "web" ? "formWeb" : "formDesk")); }
 
 function card(b){
   const f = formOf(b);
   const acts = [];
-  if (b.web) acts.push(`<a class="btn blue sm" href="${b.web}" target="_blank" rel="noopener noreferrer">打开网页驱动</a>`);
-  if (b.desk) acts.push(`<a class="btn ghost sm" href="${b.desk}" target="_blank" rel="noopener noreferrer">客户端</a>`);
+  if (b.web) acts.push(`<a class="btn blue sm" href="${b.web}" target="_blank" rel="noopener noreferrer">${t("openWeb")}</a>`);
+  if (b.desk) acts.push(`<a class="btn ghost sm" href="${b.desk}" target="_blank" rel="noopener noreferrer">${t("client")}</a>`);
   /* 子品牌与提示文案只参与检索，不在卡片上显示 */
   return `<div class="card${hits.has(b.id) ? " hit" : ""}">
     <div class="card-top"><div class="brandline">${logoOf(b.id)}<div>
@@ -319,13 +429,16 @@ function render(){
     return (b.name + " " + (b.sub || "") + " " + (b.kw || "") + " " + b.tags.join(" ")).toLowerCase().includes(q);
   });
   $("#grid").innerHTML = list.length ? list.map(card).join("")
-    : '<div class="tip" style="grid-column:1/-1">没有匹配的条目。</div>';
+    : `<div class="tip" style="grid-column:1/-1">${t("noMatch")}</div>`;
 }
 
 /* ---------- 识别 ---------- */
 let last = [];
 
 const modalEl = $("#modal");
+/* modalPainter 记住「这个弹窗怎么画」，切换语言时就地重绘，不用重新触发识别 */
+let modalPainter = null;
+
 function openModal(title, html, narrow){
   $("#mTitle").textContent = title;
   $("#mBody").innerHTML = html;
@@ -335,18 +448,26 @@ function openModal(title, html, narrow){
 function closeModal(){
   modalEl.classList.add("hide");
   $("#mBody").innerHTML = "";
+  modalPainter = null;
+}
+function paintModal(fn){
+  modalPainter = fn;
+  fn();
+}
+function tipModal(titleKey, bodyFn, narrow){
+  paintModal(() => openModal(t(titleKey), `<div class="tip">${bodyFn()}</div>`, narrow));
 }
 
 function addForm(){
   const opts = BRANDS.map(b => `<option value="${b.id}">${b.name}</option>`).join("");
-  openModal("手动添加设备", `<div class="bind">
-      <select class="pick"><option value="">选择品牌</option>${opts}<option value="__n">自行输入品牌</option></select>
-      <input type="text" class="pick-own hide" placeholder="品牌名称" maxlength="24">
+  paintModal(() => openModal(t("addTitle"), `<div class="bind">
+      <select class="pick"><option value="">${t("pickBrand")}</option>${opts}<option value="__n">${t("ownBrand")}</option></select>
+      <input type="text" class="pick-own hide" placeholder="${t("brandName")}" maxlength="24">
       ${kindSelect("kb")}
-      <input type="text" class="model" placeholder="型号" maxlength="36">
-      <button class="btn blue sm" data-new="1">保存</button>
-      <button class="btn ghost sm" data-cancel="1">取消</button>
-    </div>`);
+      <input type="text" class="model" placeholder="${t("model")}" maxlength="36">
+      <button class="btn blue sm" data-new="1">${t("save")}</button>
+      <button class="btn ghost sm" data-cancel="1">${t("cancel")}</button>
+    </div>`));
 }
 
 function lookup(vid, pid){
@@ -368,13 +489,12 @@ function lookup(vid, pid){
 }
 
 function actBtn(r){
-  if (r.brand && r.brand.web) return `<a class="btn blue sm" href="${r.brand.web}" target="_blank" rel="noopener noreferrer">前往 ${r.brand.name}</a>`;
-  if (r.brand && r.brand.desk) return `<a class="btn blue sm" href="${r.brand.desk}" target="_blank" rel="noopener noreferrer">下载客户端</a>`;
-  if (r.mf) return `<a class="btn blue sm" href="https://usevia.app" target="_blank" rel="noopener noreferrer">在 VIA 中配置</a>`;
+  if (r.brand && r.brand.web) return `<a class="btn blue sm" href="${r.brand.web}" target="_blank" rel="noopener noreferrer">${tf("goBrand", { b: r.brand.name })}</a>`;
+  if (r.brand && r.brand.desk) return `<a class="btn blue sm" href="${r.brand.desk}" target="_blank" rel="noopener noreferrer">${t("dlClient")}</a>`;
+  if (r.mf) return `<a class="btn blue sm" href="https://usevia.app" target="_blank" rel="noopener noreferrer">${t("viaConfig")}</a>`;
   return "";
 }
 
-const KIND = { kb:"键盘", mouse:"鼠标", headset:"耳机" };
 const KIND_IDS = ["kb", "mouse", "headset"];
 
 function guessKind(name, brand){
@@ -386,12 +506,12 @@ function guessKind(name, brand){
   return "kb";
 }
 function kindOf(entry){
-  if (entry.kind && KIND[entry.kind]) return entry.kind;
+  if (entry.kind && KIND_IDS.includes(entry.kind)) return entry.kind;
   return guessKind(entry.model, brandInfo(entry));
 }
 function kindSelect(cur){
   return `<select class="kinds">` + KIND_IDS.map(k =>
-    `<option value="${k}"${k === cur ? " selected" : ""}>${KIND[k]}</option>`).join("") + `</select>`;
+    `<option value="${k}"${k === cur ? " selected" : ""}>${kindLabel(k)}</option>`).join("") + `</select>`;
 }
 
 function row(d){
@@ -400,11 +520,11 @@ function row(d){
   const idline = `${hx(d.vendorId)}:${hx(d.productId)}`;
 
   if (r) {
-    const title = r.own ? (r.name || "已记录的设备") : (r.name || (r.mf + " 设备（型号未收录）"));
-    const sub = r.own ? (r.brand ? r.brand.name : "已记录") : r.mf;
+    const title = r.own ? (r.name || t("recordedDev")) : (r.name || (r.mf + t("unknownModel")));
+    const sub = r.own ? (r.brand ? r.brand.name : t("recorded")) : r.mf;
     const keep = (!r.own && r.brand)
-      ? `<button class="btn blue sm" data-add="${k}" data-brand="${r.brand.id}" data-name="${(r.name || "").replace(/"/g, "&quot;")}">添加</button>` : "";
-    const del = r.own ? `<button class="btn ghost sm" data-forget="${k}">移除</button>` : "";
+      ? `<button class="btn blue sm" data-add="${k}" data-brand="${r.brand.id}" data-name="${(r.name || "").replace(/"/g, "&quot;")}">${t("addBtn")}</button>` : "";
+    const del = r.own ? `<button class="btn ghost sm" data-forget="${k}">${t("removeBtn")}</button>` : "";
     return `<div class="dev">
       <div class="brandline">${r.brand ? logoOf(r.brand.id) : ""}<div>
         <div class="dev-name">${title}</div>
@@ -416,14 +536,14 @@ function row(d){
   const opts = BRANDS.map(b => `<option value="${b.id}">${b.name}</option>`).join("");
   const gk = guessKind(d.productName, null);
   return `<div class="dev">
-    <div><div class="dev-name">${d.productName || "未命名设备"}</div>
-      <div class="dev-meta">${idline} · 未收录</div></div>
+    <div><div class="dev-name">${d.productName || t("unnamed")}</div>
+      <div class="dev-meta">${idline} · ${t("notListed")}</div></div>
     <div class="bind">
-      <select class="pick"><option value="">选择品牌</option>${opts}<option value="__n">自行输入品牌</option></select>
-      <input type="text" class="pick-own hide" placeholder="品牌名称" maxlength="24">
+      <select class="pick"><option value="">${t("pickBrand")}</option>${opts}<option value="__n">${t("ownBrand")}</option></select>
+      <input type="text" class="pick-own hide" placeholder="${t("brandName")}" maxlength="24">
       ${kindSelect(gk)}
-      <input type="text" class="model" placeholder="型号" maxlength="36">
-      <button class="btn blue sm" data-save="${k}">保存</button>
+      <input type="text" class="model" placeholder="${t("model")}" maxlength="36">
+      <button class="btn blue sm" data-save="${k}">${t("save")}</button>
     </div>
   </div>`;
 }
@@ -436,14 +556,13 @@ function show(list, silent){
   list.forEach(d => { const r = st[d.vendorId + ":" + d.productId]; if (r) hits.add(r.brand); });
   render(); renderMine();
   if (silent || modalEl.classList.contains("hide")) return;
-  const t = `识别结果 · ${list.length} 台设备`;
-  $("#mTitle").textContent = t;
+  $("#mTitle").textContent = tf("resultTitle", { n: list.length });
   $("#mBody").innerHTML = list.map(row).join("");
 }
 
 function openResult(list){
   show(list, true);
-  openModal(`识别结果 · ${list.length} 台设备`, list.map(row).join(""));
+  paintModal(() => openModal(tf("resultTitle", { n: list.length }), list.map(row).join("")));
 }
 
 /* ---------- 我的设备 ---------- */
@@ -454,7 +573,7 @@ const idText = key => {
   const part = s => /^\d+$/.test(s) ? hx(+s) : String(s).toUpperCase();
   return part(p[0]) + ":" + part(p[1]);
 };
-const idLine = it => it.manual ? "手动添加" : idText(it.key);
+const idLine = it => it.manual ? t("manualTag") : idText(it.key);
 
 function mineList(){
   const st = store(), out = [];
@@ -470,16 +589,16 @@ function mineList(){
 
 function mineRow(it){
   const b = brandInfo(it);
-  const title = it.model || (b ? b.name : "未命名设备");
-  const sub = [b ? b.name : "品牌未指定", idLine(it)].join(" · ");
+  const title = it.model || (b ? b.name : t("unnamed"));
+  const sub = [b ? b.name : t("noBrand"), idLine(it)].join(" · ");
   const link = b && b.web
-    ? `<a class="btn blue sm" href="${b.web}" target="_blank" rel="noopener noreferrer">前往 ${b.name}</a>` : "";
+    ? `<a class="btn blue sm" href="${b.web}" target="_blank" rel="noopener noreferrer">${tf("goBrand", { b: b.name })}</a>` : "";
   return `<div class="dev" data-row="${it.key}">
     <div class="brandline">${b && b.id ? logoOf(b.id) : ""}<div>
       <div class="dev-name">${title}</div>
       <div class="dev-meta">${sub}</div></div></div>
     <div class="dev-act">${kindSelect(it.kind)}${link}
-      <button class="btn ghost sm" data-rm="${it.key}">删除</button></div>
+      <button class="btn ghost sm" data-rm="${it.key}">${t("del")}</button></div>
   </div>`;
 }
 
@@ -487,7 +606,7 @@ function renderMine(){
   const p = $("#mine"), list = mineList();
   if (!list.length) { p.classList.add("hide"); p.innerHTML = ""; info(); return; }
   p.classList.remove("hide");
-  p.innerHTML = `<h2>我的设备 <span class="cnt">${list.length} 台 · 已记录在本机</span></h2>` +
+  p.innerHTML = `<h2>${t("mineTitle")} <span class="cnt">${tf("mineCnt", { n: list.length })}</span></h2>` +
     list.map(mineRow).join("");
   info();
 }
@@ -495,18 +614,38 @@ function renderMine(){
 /* ---------- 抽取 ---------- */
 function bagRow(kind, it){
   const b = brandInfo(it);
-  const name = it.model || (b ? b.name : "未命名设备");
+  const name = it.model || (b ? b.name : t("unnamed"));
   const link = b && b.web
-    ? `<a class="btn blue sm" href="${b.web}" target="_blank" rel="noopener noreferrer">前往 ${b.name}</a>` : "";
+    ? `<a class="btn blue sm" href="${b.web}" target="_blank" rel="noopener noreferrer">${tf("goBrand", { b: b.name })}</a>` : "";
   return `<div class="bagrow">
     <div class="brandline">${b && b.id ? logoOf(b.id) : ""}<div>
       <div class="dev-name">${name}</div>
-      <div class="dev-meta">${b ? b.name : "品牌未指定"} · ${idLine(it)}</div></div></div>
-    <div class="dev-act"><span class="kindtag">${KIND[kind]}</span>${link}</div>
+      <div class="dev-meta">${b ? b.name : t("noBrand")} · ${idLine(it)}</div></div></div>
+    <div class="dev-act"><span class="kindtag">${kindLabel(kind)}</span>${link}</div>
   </div>`;
 }
 
-let drawing = false, drawCount = 0;
+let drawing = false, drawCount = 0, lastDraw = null, bagMode = "";
+
+function paintEmpty(){
+  bagMode = "empty";
+  const bag = $("#bag");
+  bag.classList.remove("hide");
+  bag.innerHTML = `<h2>${t("drawTitle")}</h2><div class="tip">${t("drawEmpty")}</div>`;
+}
+
+/* 抽取结果与「再抽一次」按钮，切换语言时就地重绘 */
+function paintBag(items){
+  bagMode = "result";
+  const bag = $("#bag");
+  bag.classList.remove("hide");
+  bag.innerHTML = `<h2>${t("drawResult")}</h2>` +
+    items.map(d => bagRow(d.kind, d.item)).join("") +
+    `<div class="drawbar"><button class="btn sm" id="redraw">${t("redraw")}</button>
+      <span class="stat">${tf("drawStat", { n: drawCount })}</span></div>`;
+  const rd = bag.querySelector("#redraw");
+  if (rd) rd.addEventListener("click", draw);
+}
 
 function draw(){
   if (drawing) return;
@@ -517,7 +656,8 @@ function draw(){
   bag.classList.remove("hide");
 
   if (!kinds.length) {
-    bag.innerHTML = `<h2>抽取</h2><div class="tip">尚无已记录的设备。请先通过「识别本机设备」或「手动添加」录入设备后再抽取。</div>`;
+    lastDraw = null;
+    paintEmpty();
     bag.scrollIntoView({ block: "nearest", behavior: "smooth" });
     return;
   }
@@ -527,11 +667,11 @@ function draw(){
     return { kind: k, item: arr[Math.floor(Math.random() * arr.length)] , pool: arr };
   });
 
-  bag.innerHTML = `<h2>抽取结果</h2>` +
+  bag.innerHTML = `<h2>${t("drawResult")}</h2>` +
     drawn.map(d => `<div class="bagrow" data-k="${d.kind}">
       <div class="brandline"><span style="width:19px;height:19px;flex:none"></span><div>
-        <div class="dev-name roll spin">—</div><div class="dev-meta">抽取中</div></div></div>
-      <div class="dev-act"><span class="kindtag">${KIND[d.kind]}</span></div>
+        <div class="dev-name roll spin">—</div><div class="dev-meta">${t("rolling")}</div></div></div>
+      <div class="dev-act"><span class="kindtag">${kindLabel(d.kind)}</span></div>
     </div>`).join("");
 
   drawing = true;
@@ -540,7 +680,7 @@ function draw(){
     cells.forEach((c, i) => {
       const d = drawn[i], pick = d.pool[Math.floor(Math.random() * d.pool.length)];
       const b = brandInfo(pick);
-      c.querySelector(".dev-name").textContent = pick.model || (b ? b.name : "未命名设备");
+      c.querySelector(".dev-name").textContent = pick.model || (b ? b.name : t("unnamed"));
     });
   }, 55);
 
@@ -548,25 +688,21 @@ function draw(){
     clearInterval(timer);
     drawing = false;
     drawCount++;
-    bag.innerHTML = `<h2>抽取结果</h2>` +
-      drawn.map(d => bagRow(d.kind, d.item)).join("") +
-      `<div class="drawbar"><button class="btn sm" id="redraw">再抽一次</button>
-        <span class="stat">本页已抽取 ${drawCount} 次</span></div>`;
-    const rd = bag.querySelector("#redraw");
-    if (rd) rd.addEventListener("click", draw);
+    lastDraw = drawn.map(d => ({ kind: d.kind, item: d.item }));
+    paintBag(lastDraw);
   }, 560);
 }
 
 
 async function scan(){
   if (!("hid" in navigator)) {
-    openModal("无法识别", '<div class="tip">当前浏览器不支持 WebHID，请改用 Chrome 或 Edge。</div>', true);
+    tipModal("errTitle", () => t("noHid"), true);
     return;
   }
   let list = [];
   try { list = await navigator.hid.requestDevice({ filters: [] }); }
   catch (e) {
-    openModal("无法识别", `<div class="tip">未获得设备授权：<code>${e.name}</code></div>`, true);
+    tipModal("errTitle", () => tf("noAuth", { e: `<code>${e.name}</code>` }), true);
     return;
   }
   if (!list.length) {
@@ -574,7 +710,7 @@ async function scan(){
     let known = [];
     try { known = await navigator.hid.getDevices(); } catch (e) {}
     if (known && known.length) { openResult(known); return; }
-    openModal("未选择设备", '<div class="tip">未选择任何设备。请改用有线或 2.4G 连接后重试，蓝牙连接无法被识别。</div>', true);
+    tipModal("noPickTitle", () => t("noPick"), true);
     return;
   }
   openResult(list);
@@ -590,6 +726,7 @@ async function quiet(){
 $("#scan").addEventListener("click", scan);
 $("#draw").addEventListener("click", draw);
 $("#addnew").addEventListener("click", addForm);
+$("#lang").addEventListener("click", () => setLang(LANG === "zh" ? "en" : "zh"));
 
 $("#mBody").addEventListener("change", e => {
   const p = e.target.closest(".pick");
@@ -681,7 +818,7 @@ document.addEventListener("keydown", e => {
 
 function info(){
   const n = Object.keys(store()).length;
-  $("#storeInfo").textContent = n ? `已记录 ${n} 台` : "";
+  $("#storeInfo").textContent = n ? tf("stored", { n: n }) : "";
 }
 $("#exp").addEventListener("click", () => {
   const blob = new Blob([JSON.stringify({ v: 2, devices: store() }, null, 2)], { type: "application/json" });
@@ -698,18 +835,20 @@ $("#file").addEventListener("change", e => {
       const o = JSON.parse(r.result), inc = o.devices || o, st = store();
       for (const k in inc) if (!st[k]) st[k] = inc[k];
       persist(st); info(); if (last.length) show(last);
-    } catch (err) { alert("请选择由本页导出的 JSON 文件。"); }
+    } catch (err) { alert(t("badFile")); }
   };
   r.readAsText(f);
   e.target.value = "";
 });
 
 /* ---------- 启动 ---------- */
-render(); renderMine(); info();
+let bannerOn = false;
+applyLang();
 if (!lsOK) {
+  bannerOn = true;
   const b = $("#banner");
   b.classList.remove("hide");
-  b.textContent = "浏览器已禁止本地存储，设备指认仅在当前标签页内有效。长期保存请使用页脚的「导出设备」功能。";
+  b.textContent = t("lsBlocked");
 }
 if ("hid" in navigator && navigator.hid.addEventListener) {
   navigator.hid.addEventListener("connect", quiet);
