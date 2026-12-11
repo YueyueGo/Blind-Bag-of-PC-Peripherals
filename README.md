@@ -1,10 +1,16 @@
 # 外设盲抽袋 · Blind Bag of PC Peripherals
 
-在线访问：https://yueyuego.github.io/Blind-Bag-of-PC-Peripherals/
+在线访问 / Live: https://yueyuego.github.io/Blind-Bag-of-PC-Peripherals/
+
+[中文](#zh) · [English](#en)
+
+<a id="zh"></a>
+
+## 中文
 
 整站就是一个 `index.html`，可直接在浏览器打开，不依赖服务器，不需要安装任何东西。
 
-## 功能
+### 功能
 
 - **网页驱动入口**：只收录提供网页端驱动的品牌，一键直达各家配置页；同一品牌另有客户端的也一并给出下载入口
 - **识别本机设备**：通过 WebHID 读取已连接的键盘、鼠标、耳机，自动定位到对应品牌入口；按 VID/PID 匹配到具体型号，识别不到型号时回退到品牌
@@ -13,7 +19,7 @@
 
 浏览器需支持 WebHID（Chrome / Edge）。线上访问用 HTTPS 即可；本地打开时建议用 `http://127.0.0.1` 而非 `file://`，这样设备授权会被浏览器记住，不必每次重新选择。
 
-## 已支持的品牌
+### 已支持的品牌
 
 | 品牌 | 网页驱动 | 品类 |
 | --- | --- | --- |
@@ -47,3 +53,53 @@
 | Vial | https://vial.rocks |
 
 共 21 个品牌，全部提供网页端驱动。
+
+<a id="en"></a>
+
+## English
+
+The whole site is a single `index.html`. Open it in any browser — no server, nothing to install.
+
+### Features
+
+- **Web driver links**: only brands with a browser-based configurator are listed; each entry links straight to its web driver, plus the desktop client download where one exists
+- **Detect my devices**: reads connected keyboards, mice and headsets over WebHID and points to the matching brand; matched to a specific model by VID/PID, falling back to the brand when the model is unknown
+- **My devices**: records live in browser local storage — change the category, delete an entry, type a brand by hand to add a device that cannot be detected, and export / import as JSON
+- **Draw**: picks one keyboard, one mouse and one headset from your recorded devices
+
+Requires WebHID (Chrome / Edge). The hosted site runs over HTTPS; when opening the file locally, prefer `http://127.0.0.1` over `file://` so device permissions are remembered instead of being requested again each time.
+
+### Supported brands
+
+| Brand | Web driver | Category |
+| --- | --- | --- |
+| ATK (VXE) | https://hub.atk.pro | Keyboard, Mouse, Headset |
+| VGN | https://hub.vgnlab.com.cn/ | Keyboard, Mouse, Headset |
+| AULA | https://hub.aulacn.com | Keyboard, Mouse |
+| DAREU | https://dr.dareu.com/ | Keyboard, Mouse, Headset |
+| RAPOO | https://hub.rapoo.cn | Keyboard, Mouse |
+| EWEADN | https://www.eweadn.cn/driver | Keyboard, Mouse, Headset |
+| AJAZZ | https://www.a-jazz.com/h-col-157.html | Keyboard, Mouse |
+| Redragon | https://www.redragonzone.cn/content/index/56 | Keyboard, Mouse |
+| GANSS | https://ganss.driveall.cn/ | Keyboard |
+| MonsGeek | https://web.monsgeek.com/ | Keyboard |
+| MAD CATZ | https://hub.fgg.com.cn | Keyboard |
+| LEOBOG | https://www.leobog.com/web-driven | Keyboard, Mouse |
+| AKKO | https://hub.akkogear.com | Keyboard, Mouse, Headset |
+| MCHOSE | https://www.mchose.com.cn/#/connectDevice | Keyboard, Mouse |
+| NuPhy | https://nuphyio.com | Keyboard |
+| Keychron (Lemokey) | https://launcher.keychron.com | Keyboard, Mouse |
+| Wooting | https://wootility.io | Keyboard |
+| MelGeek | https://hive.melgeek.cn | Keyboard |
+| IQUNIX | https://ez.iqunix.com | Keyboard |
+| Arbiter Studio | https://app.arbiterstudio.com | Keyboard |
+| Keyverse | https://hub.infiverse.cn/ | Keyboard |
+
+Generic configurators (not brands; for QMK keyboards):
+
+| Tool | Web driver |
+| --- | --- |
+| VIA | https://usevia.app |
+| Vial | https://vial.rocks |
+
+21 brands in total, all with a web-based driver.
